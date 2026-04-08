@@ -1,0 +1,28 @@
+{
+  "name": "hardhat-tutorial",
+  "version": "1.0.0",
+  "description": "Beginners guide to hardhat and wagmi dapp development. This is first step to Scaffold-2 understanding.",
+  "keywords": [
+    "hardhat",
+    "wagmi",
+    "dapp",
+    "scaffold-2"
+  ],
+  "main": "hardhat.config.js",
+  "directories": {
+    "test": "test"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@nomicfoundation/hardhat-chai-matchers": "^2.1.2",
+    "@nomicfoundation/hardhat-ethers": "^3.0.0",
+    "@nomicfoundation/hardhat-ignition-ethers": "^0.15.17",
+    "@nomicfoundation/hardhat-toolbox": "^5.0.0",
+    "chai": "^4.5.0",
+    "hardhat": "^2.19.0"
+  }
+}
